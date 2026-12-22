@@ -16,7 +16,7 @@ I'm a 17-year-old college student from India learning web development, Python, g
 | [Attendance Tracker 75](https://github.com/krushnarajsolanki999-hue/attendance-tracker-75) | College 75% attendance tracker with safe-skip & recovery math | [Demo](https://krushnarajsolanki999-hue.github.io/attendance-tracker-75/) |
 | [Video Contact Sheet](https://github.com/krushnarajsolanki999-hue/video-contact-sheet) | Python + FFmpeg CLI turning videos into labeled 4×2 PNG previews | CLI |
 | [For My Favorite Human](https://github.com/krushnarajsolanki999-hue/lucent-semifreddo-bcdb6a) | Interactive, animated appreciation website | [Demo](https://krushnarajsolanki999-hue.github.io/lucent-semifreddo-bcdb6a/) |
-
+| [Invoice Maker INR](https://github.com/krushnarajsolanki999-hue/invoice-maker-inr) | Browser GST invoice & receipt maker in ₹ with A4 PDF print | [Demo](https://krushnarajsolanki999-hue.github.io/invoice-maker-inr/) |
 ## Tech & Tools
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
