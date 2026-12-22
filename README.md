@@ -8,14 +8,14 @@ I'm a 17-year-old college student from India learning web development, Python, g
 - Interactive games and experiments
 - Lightweight tools for creators
 
+
 ## Projects
 
-| Project | Description |
-| --- | --- |
-| [For My Favorite Human](https://github.com/krushnarajsolanki999-hue/lucent-semifreddo-bcdb6a) | Interactive, animated appreciation website |
-| Free web app | Upcoming |
-| Interactive game | Upcoming |
-| Creator tool | Upcoming |
+| Project | Description | Live |
+| --- | --- | --- |
+| [Attendance Tracker 75](https://github.com/krushnarajsolanki999-hue/attendance-tracker-75) | College 75% attendance tracker with safe-skip & recovery math | [Demo](https://krushnarajsolanki999-hue.github.io/attendance-tracker-75/) |
+| [Video Contact Sheet](https://github.com/krushnarajsolanki999-hue/video-contact-sheet) | Python + FFmpeg CLI turning videos into labeled 4×2 PNG previews | CLI |
+| [For My Favorite Human](https://github.com/krushnarajsolanki999-hue/lucent-semifreddo-bcdb6a) | Interactive, animated appreciation website | [Demo](https://krushnarajsolanki999-hue.github.io/lucent-semifreddo-bcdb6a/) |
 
 ## Tech & Tools
 
